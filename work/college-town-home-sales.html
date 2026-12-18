@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College-town home sales | John Thomas</title>
+  <meta name="description" content="Ten questions about 35,442 home sales near university campuses, with charts, an explorer and data-quality notes.">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="../index.html">John Thomas</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../work.html" aria-current="page">Work</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>College-town home sales</h1>
+    <p class="meta"><span class="tag">Data analysis</span><span class="tag">Business analytics</span><span class="tag">Website project, part 2</span></p>
+    <p class="lede">What the project is, what I asked of the data, and what the results show.</p>
+
+    <h2>The project</h2>
+    <p>The dataset holds 35,442 home sales around 11 university campuses, in 18 cities and towns across 11 states. Each row is one completed sale, with the dates the home was listed, went under contract and closed, and its price, size, age and tax details.</p>
+    <p>I built a website that answers ten questions about the data. Questions 1 to 6 always use the same rules. Questions 7 to 10 let the reader choose a city, price range, bedroom count or campus area. The site also has an explorer with filters, a map, a histogram, a sortable table and a side-by-side comparison.</p>
+    <p><a href="https://jnthomas6.github.io/campustown-home-sales-site/">Open the live site</a> · <a href="https://github.com/jnthomas6/campustown-home-sales-site">View the code</a></p>
+
+    <h2>Rules I used</h2>
+    <ul>
+      <li><strong>Price range:</strong> sales from $10,000 to $5,000,000, inclusive, unless a question says otherwise. The data description sheet lists 40 sales under $10,000, so the cutoff removes clearly impossible prices.</li>
+      <li><strong>Days on market:</strong> contract date minus list date, using only sales that have both dates. A blank date is never treated as zero.</li>
+      <li><strong>Medians</strong> are used unless the question asks for a mean. Ties are reported in full.</li>
+      <li><strong>Missing values</strong> are left out of any calculation that needs them.</li>
+    </ul>
+
+    <h2>Result: highest median sale price</h2>
+    <p>Davis, CA has the highest median sale price in the dataset, at $889,000 across 941 sales. Pittsboro, NC follows at $876,986, but it has only 92 sales, so its median is less stable. Chapel Hill, NC has $734,000 across 2,705 sales.</p>
+    <figure>
+      <img src="../images/q1-median-price.png" alt="Horizontal bar chart of median sale price by city. Davis, CA is highlighted at the top with $889,000." width="1000" height="860" loading="lazy">
+      <figcaption>Median sale price by city, sales from $10,000 to $5,000,000. The highest is highlighted.</figcaption>
+    </figure>
+
+    <h2>Result: change by campus area, 2024 to 2025</h2>
+    <p>The site compares the median sale price in each campus area for 2024 and 2025. The chart shows the percent change, and the table gives the sales count and median for each year.</p>
+    <figure>
+      <img src="../images/q4-campus-change-chart.png" alt="Column chart of percent change in median sale price by campus area, 2024 to 2025." width="1000" height="700" loading="lazy">
+      <figcaption>Percent change in median sale price by campus area, 2024 to 2025.</figcaption>
+    </figure>
+
+    <h2>How I built it</h2>
+    <p>I worked with an AI coding agent, Claude Code, which wrote most of the code. I set the questions and rules, checked the numbers against the data, and asked for changes in rounds. The site is plain HTML, CSS and JavaScript, with no build step. Data preparation is in Python scripts in the repository.</p>
+    <p>Each round of changes is a separate commit in the repository's history, so you can see how the site changed.</p>
+
+  </main>
+
+  <footer class="site">
+    <div class="wrap">John Thomas · <a href="mailto:jthom74@illinois.edu">jthom74@illinois.edu</a></div>
+  </footer>
+</body>
+</html>
