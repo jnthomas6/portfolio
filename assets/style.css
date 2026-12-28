@@ -79,3 +79,8 @@ footer.site .wrap { padding-top: 1rem; padding-bottom: 1rem; }
 .split { display: grid; grid-template-columns: 1fr; gap: 2rem; margin-top: 2.5rem; }
 .split ul { padding-left: 1.2rem; }
 @media (min-width: 40rem) { .split { grid-template-columns: 1fr 1fr; } .hero h1 { font-size: 2.8rem; } }
+
+.pair { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 40rem) { .pair { grid-template-columns: 1fr 1fr; } }
+.pair figure { margin: 0; }
+.pair img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--border); }
