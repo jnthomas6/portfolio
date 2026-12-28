@@ -71,6 +71,7 @@ footer.site .wrap { padding-top: 1rem; padding-bottom: 1rem; }
 .card.project { display: flex; flex-direction: column; text-decoration: none; color: var(--text); padding: 0; overflow: hidden; }
 .card.project img { width: 100%; height: 11rem; object-fit: cover; object-position: top left; border-bottom: 1px solid var(--border); background: var(--page); }
 .card.project .card-body { padding: 1rem 1.1rem 1.2rem; }
+.card.project .meta { margin: 0 0 .6rem; }
 .card.project h3 { margin: .2rem 0 .4rem; font-size: 1.05rem; }
 .card.project p { margin: 0; color: var(--muted); font-size: .95rem; }
 .card.project:hover { border-color: var(--accent); }
